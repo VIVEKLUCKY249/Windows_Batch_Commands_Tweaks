@@ -1,0 +1,55 @@
+[
+  // =========================================================================
+  // 1. TAB & EDITOR CLOSING (Release Ctrl+Alt+Q, then tap a single key)
+  // =========================================================================
+  {
+    "key": "ctrl+alt+q q",
+    "command": "workbench.action.closeActiveEditor"
+  },
+  {
+    "key": "ctrl+alt+q a",
+    "command": "workbench.action.closeAllEditors"
+  },
+  {
+    "key": "ctrl+alt+q o",
+    "command": "workbench.action.closeOtherEditors"
+  },
+  {
+    "key": "ctrl+alt+q s",
+    "command": "workbench.action.closeUnmodifiedEditors"
+  },
+  {
+    "key": "ctrl+alt+q g",
+    "command": "workbench.action.closeEditorsInGroup"
+  },
+
+  // =========================================================================
+  // 2. WORKSPACE, WINDOW & FULL EXIT (Single-tap second keys)
+  // =========================================================================
+  {
+    "key": "ctrl+alt+q f",
+    "command": "workbench.action.closeFolder",
+    "when": "workspaceFolderCount != 0"
+  },
+  {
+    "key": "ctrl+alt+q w",
+    "command": "workbench.action.closeWindow"
+  },
+  {
+    "key": "ctrl+alt+q x",
+    "command": "workbench.action.quit"
+  },
+
+  // =========================================================================
+  // 3. PREVENT ACCIDENTAL EXITS
+  // =========================================================================
+  {
+    "key": "ctrl+q",
+    "command": "workbench.action.quit"
+  }
+  ,
+  {
+    "key": "ctrl+x x",
+    "command": "workbench.action.quit"
+  }
+]
