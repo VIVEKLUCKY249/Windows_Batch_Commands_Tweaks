@@ -1,0 +1,45 @@
+[
+  // =========================================================
+  // EXIT & WINDOW MANAGEMENT (Ctrl+Q, ...)
+  // =========================================================
+  { "keys": ["ctrl+q", "x"], "command": "exit" },
+  { "keys": ["ctrl+q", "q"], "command": "exit" },
+  { "keys": ["ctrl+q", "w"], "command": "close_window" },
+  { "keys": ["ctrl+q", "n"], "command": "new_window" },
+
+  // =========================================================
+  // CLOSING FILES & TABS (Ctrl+Q, ...)
+  // =========================================================
+  { "keys": ["ctrl+q", "c"], "command": "close" },
+  { "keys": ["ctrl+q", "a"], "command": "close_all" },
+  {
+    "keys": ["ctrl+q", "o"],
+    "command": "close_others_by_index",
+    "args": { "group": -1, "index": -1 }
+  },
+  {
+    "keys": ["ctrl+q", "r"],
+    "command": "close_to_right_by_index",
+    "args": { "group": -1, "index": -1 }
+  },
+  { "keys": ["ctrl+q", "t"], "command": "reopen_last_file" },
+
+  // =========================================================
+  // SAVING & FILE ACTIONS (Ctrl+Q, ...)
+  // =========================================================
+  { "keys": ["ctrl+q", "s"], "command": "save" },
+  { "keys": ["ctrl+q", "shift+s"], "command": "save_all" },
+  { "keys": ["ctrl+q", "d"], "command": "diff_changes" },
+
+  // =========================================================
+  // PROJECT & WORKSPACE MANAGEMENT (Ctrl+Q, ...)
+  // =========================================================
+  { "keys": ["ctrl+q", "p"], "command": "close_workspace" },
+  { "keys": ["ctrl+q", "shift+p"], "command": "prompt_select_workspace" },
+
+  // =========================================================
+  // MACROS (Re-mapped since Ctrl+Q is now the leader key)
+  // =========================================================
+  { "keys": ["ctrl+q", "m"], "command": "toggle_record_macro" },
+  { "keys": ["ctrl+q", "shift+m"], "command": "run_macro" }
+]
